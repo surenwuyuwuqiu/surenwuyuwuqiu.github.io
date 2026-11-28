@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>John (@surenwuyuwuqiu) — Systems, TSDB & Infrastructure Engineer</title>
+  <meta name="description" content="Personal homepage of John (@surenwuyuwuqiu) — Go, Time-Series Databases (VictoriaMetrics, InfluxDB), Virtualization (libvirt, EDK2/OVMF), and eBPF." />
+  <meta property="og:title" content="John (@surenwuyuwuqiu) — Personal Homepage" />
+  <meta property="og:description" content="Systems, Time-Series Database & Infrastructure Engineering — Go, VictoriaMetrics, InfluxDB, libvirt, EDK2/OVMF, eBPF." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://surenwuyuwuqiu.github.io/" />
+  <link rel="icon" href="https://avatars.githubusercontent.com/u/71960717?v=4" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand-prompt">~</span>
+        <span class="brand-name">surenwuyuwuqiu</span>
+        <span class="cursor" aria-hidden="true"></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#stack" data-i18n="nav.stack">Focus & Stack</a>
+        <a href="#explorations" data-i18n="nav.explorations">Ecosystem</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="header-controls">
+        <button id="lang-toggle" class="icon-btn mono" type="button" aria-label="Switch language" title="Switch language / 切换语言">
+          <span class="lang-label">中文</span>
+        </button>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle color theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero container">
+      <div class="hero-left">
+        <div class="profile-chip">
+          <img src="https://avatars.githubusercontent.com/u/71960717?v=4" alt="John's GitHub avatar" class="avatar" width="44" height="44" />
+          <div>
+            <div class="chip-name">John <span class="mono muted">@surenwuyuwuqiu</span></div>
+            <div class="chip-status mono">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span data-i18n="hero.status">Building reliable storage & infrastructure tooling</span>
+            </div>
+          </div>
+        </div>
+
+        <h1 class="hero-title" data-i18n="hero.title">
+          Systems, Time-Series Storage &amp; Infrastructure Engineering.
+        </h1>
+
+        <p class="hero-desc" data-i18n="hero.desc">
+          I build practical Go tooling for observability &amp; time-series databases (VictoriaMetrics, InfluxDB) and dig deep into Linux virtualization, UEFI/OVMF firmware, and eBPF.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">
+            <span data-i18n="hero.ctaProjects">Explore Projects</span>
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+          <a href="https://github.com/surenwuyuwuqiu" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.26 5.68.42.36.79 1.07.79 2.15 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+            <span>GitHub</span>
+          </a>
+          <button type="button" id="copy-email-btn" class="btn btn-ghost mono" data-email="surenwuyuwuqiu@outlook.com">
+            <span data-i18n="hero.copyEmail">Copy Email</span>
+          </button>
+        </div>
+
+        <div class="metrics-strip">
+          <div class="metric">
+            <span class="metric-val mono" id="stat-repos">9</span>
+            <span class="metric-label" data-i18n="metrics.repos">Public Repos</span>
+          </div>
+          <div class="metric">
+            <span class="metric-val mono" id="stat-stars">4</span>
+            <span class="metric-label" data-i18n="metrics.stars">Total Stars</span>
+          </div>
+          <div class="metric">
+            <span class="metric-val mono">Go / C</span>
+            <span class="metric-label" data-i18n="metrics.langs">Primary Stack</span>
+          </div>
+          <div class="metric">
+            <span class="metric-val mono">2020</span>
+            <span class="metric-label" data-i18n="metrics.since">On GitHub Since</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="terminal" role="region" aria-label="Engineer profile summary in terminal format">
+          <div class="terminal-bar">
+            <div class="terminal-dots" aria-hidden="true">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <div class="terminal-title mono">john@github: ~/profile</div>
+            <div class="terminal-badge mono">zsh</div>
+          </div>
+          <div class="terminal-body mono">
+            <div class="t-line"><span class="t-prompt">$</span> <span class="t-cmd">cat</span> <span class="t-arg">profile.yaml</span></div>
+            <pre class="t-output"><span class="t-key">handle</span>:   <span class="t-str">"surenwuyuwuqiu"</span>
+<span class="t-key">name</span>:     <span class="t-str">"John"</span>
+<span class="t-key">focus</span>:
+  - <span class="t-val">Time-Series DBs (VictoriaMetrics, InfluxDB)</span>
+  - <span class="t-val">Backup, Recovery &amp; Storage Internals</span>
+  - <span class="t-val">Virtualization (KVM, libvirt, QEMU, EDK2)</span>
+  - <span class="t-val">eBPF &amp; HPC Cluster Operations</span>
+<span class="t-key">ethos</span>:    <span class="t-str">"Zero-fork pragmatism, safe by default."</span></pre>
+            <div class="t-line"><span class="t-prompt">$</span> <span class="t-cmd">gh</span> <span class="t-arg">repo list --source --limit 4</span></div>
+            <div class="t-list">
+              <a href="https://github.com/surenwuyuwuqiu/vmbackup-partition" target="_blank" rel="noopener noreferrer" class="t-row">
+                <span class="t-repo">vmbackup-partition</span>
+                <span class="t-meta">Go · VM snapshot partitioning</span>
+              </a>
+              <a href="https://github.com/surenwuyuwuqiu/influxdb-metamaker" target="_blank" rel="noopener noreferrer" class="t-row">
+                <span class="t-repo">influxdb-metamaker</span>
+                <span class="t-meta">Go · meta.db reconstruction</span>
+              </a>
+              <a href="https://github.com/surenwuyuwuqiu/hygon-edk2" target="_blank" rel="noopener noreferrer" class="t-row">
+                <span class="t-repo">hygon-edk2</span>
+                <span class="t-meta">UEFI · OVMF custom build</span>
+              </a>
+              <a href="https://github.com/surenwuyuwuqiu/libvirtDomainXMLFormat-Chinese" target="_blank" rel="noopener noreferrer" class="t-row">
+                <span class="t-repo">libvirtDomainXMLFormat-Chinese</span>
+                <span class="t-meta">Docs · libvirt XML CN</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Original Projects -->
+    <section id="projects" class="section container">
+      <div class="section-head">
+        <div>
+          <span class="section-eyebrow mono">// 01. FEATURED WORK</span>
+          <h2 class="section-title" data-i18n="projects.title">Original Projects &amp; Engineering Notes</h2>
+        </div>
+        <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true" data-i18n="filter.all">All</button>
+          <button class="filter-btn" data-filter="tsdb" role="tab" aria-selected="false" data-i18n="filter.tsdb">TSDB &amp; Storage</button>
+          <button class="filter-btn" data-filter="virt" role="tab" aria-selected="false" data-i18n="filter.virt">Virtualization &amp; UEFI</button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projects-grid">
+        <!-- Project 1 -->
+        <article class="card project-card" data-category="tsdb" data-repo="vmbackup-partition">
+          <div class="card-top">
+            <span class="pill pill-accent mono">Go · Observability</span>
+            <span class="repo-stat mono" title="GitHub Stars">★ <span class="star-count">1</span></span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://github.com/surenwuyuwuqiu/vmbackup-partition" target="_blank" rel="noopener noreferrer">
+              vmbackup-partition
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+          </h3>
+          <p class="card-desc" data-i18n="proj.vmbackup.desc">
+            Selectively mirror VictoriaMetrics vmstorage snapshots by calendar month (YYYY_MM). Zero fork of upstream code — imports official lib/backup transport directly with 100% vmrestore-compatible output.
+          </p>
+          <ul class="card-highlights">
+            <li data-i18n="proj.vmbackup.h1">Time-windowed archiving &amp; cluster subset migration without commercial licensing</li>
+            <li data-i18n="proj.vmbackup.h2">Built-in dryRun planning, empty-backup &amp; expected-month safety guards</li>
+          </ul>
+          <div class="card-footer">
+            <div class="tag-list mono">
+              <span>VictoriaMetrics</span>
+              <span>vmstorage</span>
+              <span>S3 / GCS / FS</span>
+            </div>
+            <span class="updated mono">2026-10</span>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="card project-card" data-category="tsdb" data-repo="influxdb-metamaker">
+          <div class="card-top">
+            <span class="pill pill-accent mono">Go · Disaster Recovery</span>
+            <span class="repo-stat mono" title="GitHub Stars">★ <span class="star-count">3</span></span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://github.com/surenwuyuwuqiu/influxdb-metamaker" target="_blank" rel="noopener noreferrer">
+              influxdb-metamaker
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+          </h3>
+          <p class="card-desc" data-i18n="proj.metamaker.desc">
+            InfluxDB meta.db reconstruction tool (metamaker) for recovering corrupted or lost metadata from surviving shard directories, paired with bilingual production recovery playbooks.
+          </p>
+          <ul class="card-highlights">
+            <li data-i18n="proj.metamaker.h1">Rebuilds InfluxDB metadata cleanly when meta.db is unavailable</li>
+            <li data-i18n="proj.metamaker.h2">Includes step-by-step EN/CN operations manual &amp; verification checklists</li>
+          </ul>
+          <div class="card-footer">
+            <div class="tag-list mono">
+              <span>InfluxDB</span>
+              <span>meta.db</span>
+              <span>TSDB</span>
+            </div>
+            <span class="updated mono">2026-07</span>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="card project-card" data-category="virt" data-repo="hygon-edk2">
+          <div class="card-top">
+            <span class="pill mono">UEFI · Firmware</span>
+            <span class="repo-stat mono" title="GitHub Stars">★ <span class="star-count">0</span></span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://github.com/surenwuyuwuqiu/hygon-edk2" target="_blank" rel="noopener noreferrer">
+              hygon-edk2
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+          </h3>
+          <p class="card-desc" data-i18n="proj.edk2.desc">
+            Hands-on engineering documentation for building custom Hygon EDK2 / OVMF firmware images (OVMF_CODE.fd, OVMF_VARS.fd), boot logo customization, QEMU/virt-manager validation, and UCS-2 bitmap font internals.
+          </p>
+          <ul class="card-highlights">
+            <li data-i18n="proj.edk2.h1">End-to-end GCC5 toolchain setup &amp; OvmfPkg build workflow</li>
+            <li data-i18n="proj.edk2.h2">Deep dive into UEFI SimpleFont bitmap rendering (LaffStd.c)</li>
+          </ul>
+          <div class="card-footer">
+            <div class="tag-list mono">
+              <span>EDK2</span>
+              <span>OVMF</span>
+              <span>QEMU</span>
+            </div>
+            <span class="updated mono">2025-11</span>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="card project-card" data-category="virt" data-repo="libvirtDomainXMLFormat-Chinese">
+          <div class="card-top">
+            <span class="pill mono">Docs · Virtualization</span>
+            <span class="repo-stat mono" title="GitHub Stars">★ <span class="star-count">0</span></span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://github.com/surenwuyuwuqiu/libvirtDomainXMLFormat-Chinese" target="_blank" rel="noopener noreferrer">
+              libvirtDomainXMLFormat-Chinese
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+          </h3>
+          <p class="card-desc" data-i18n="proj.libvirt.desc">
+            Structured Chinese translation and study reference of the official libvirt Domain XML Format documentation, created while mastering IaaS cloud virtualization fundamentals.
+          </p>
+          <ul class="card-highlights">
+            <li data-i18n="proj.libvirt.h1">Quick parameter lookup for KVM/QEMU domain XML definitions</li>
+            <li data-i18n="proj.libvirt.h2">Offline-friendly Markdown reference aligned with upstream libvirt docs</li>
+          </ul>
+          <div class="card-footer">
+            <div class="tag-list mono">
+              <span>libvirt</span>
+              <span>KVM</span>
+              <span>IaaS</span>
+            </div>
+            <span class="updated mono">2025-11</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Focus & Technical Stack -->
+    <section id="stack" class="section container">
+      <div class="section-head">
+        <div>
+          <span class="section-eyebrow mono">// 02. TECHNICAL DOMAINS</span>
+          <h2 class="section-title" data-i18n="stack.title">Core Focus &amp; Engineering Stack</h2>
+        </div>
+      </div>
+
+      <div class="stack-grid">
+        <div class="card stack-card">
+          <div class="stack-icon mono">01</div>
+          <h3 data-i18n="stack.tsdb.title">Time-Series &amp; Observability</h3>
+          <p data-i18n="stack.tsdb.desc">Storage layout analysis, snapshot backup/restore pipelines, metadata recovery, and production reliability for high-volume metrics.</p>
+          <div class="tag-list mono">
+            <span>VictoriaMetrics</span>
+            <span>InfluxDB</span>
+            <span>vmbackup/vmrestore</span>
+            <span>Snapshot Ops</span>
+          </div>
+        </div>
+
+        <div class="card stack-card">
+          <div class="stack-icon mono">02</div>
+          <h3 data-i18n="stack.systems.title">Systems &amp; Languages</h3>
+          <p data-i18n="stack.systems.desc">Writing clean, dependency-light CLI tools and infrastructure automation with strong safety guards and predictable operational behavior.</p>
+          <div class="tag-list mono">
+            <span>Go</span>
+            <span>C</span>
+            <span>Bash / Shell</span>
+            <span>Makefile</span>
+            <span>Linux</span>
+          </div>
+        </div>
+
+        <div class="card stack-card">
+          <div class="stack-icon mono">03</div>
+          <h3 data-i18n="stack.virt.title">Virtualization &amp; Low-Level</h3>
+          <p data-i18n="stack.virt.desc">Hands-on work across the virtualization stack — from KVM/libvirt domain XML orchestration down to QEMU and UEFI/OVMF firmware.</p>
+          <div class="tag-list mono">
+            <span>KVM</span>
+            <span>libvirt</span>
+            <span>QEMU</span>
+            <span>EDK2 / OVMF</span>
+            <span>eBPF</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Open Source Ecosystem & Forks -->
+    <section id="explorations" class="section container">
+      <div class="section-head">
+        <div>
+          <span class="section-eyebrow mono">// 03. ECOSYSTEM &amp; EXPLORATIONS</span>
+          <h2 class="section-title" data-i18n="eco.title">Upstream Projects I Study &amp; Track</h2>
+        </div>
+      </div>
+
+      <div class="eco-grid">
+        <a href="https://github.com/surenwuyuwuqiu/VictoriaMetrics" target="_blank" rel="noopener noreferrer" class="eco-item">
+          <div class="eco-head">
+            <span class="eco-name mono">VictoriaMetrics</span>
+            <span class="eco-lang mono">Go</span>
+          </div>
+          <p data-i18n="eco.vm">Fast, cost-effective monitoring solution and time-series database — upstream source studied for vmstorage partitioning &amp; backup transport.</p>
+        </a>
+
+        <a href="https://github.com/surenwuyuwuqiu/bpf-developer-tutorial" target="_blank" rel="noopener noreferrer" class="eco-item">
+          <div class="eco-head">
+            <span class="eco-name mono">bpf-developer-tutorial</span>
+            <span class="eco-lang mono">C / eBPF</span>
+          </div>
+          <p data-i18n="eco.ebpf">Step-by-step eBPF developer tutorial for kernel-level tracing, networking, and host observability.</p>
+        </a>
+
+        <a href="https://github.com/surenwuyuwuqiu/clusctl" target="_blank" rel="noopener noreferrer" class="eco-item">
+          <div class="eco-head">
+            <span class="eco-name mono">clusctl</span>
+            <span class="eco-lang mono">Go</span>
+          </div>
+          <p data-i18n="eco.clusctl">Batch operations &amp; maintenance utility for high-performance computing (HPC) cluster compute nodes.</p>
+        </a>
+
+        <a href="https://github.com/surenwuyuwuqiu/uniterm" target="_blank" rel="noopener noreferrer" class="eco-item">
+          <div class="eco-head">
+            <span class="eco-name mono">uniterm</span>
+            <span class="eco-lang mono">Go</span>
+          </div>
+          <p data-i18n="eco.uniterm">Modern cross-platform terminal emulator exploring autonomous AI agent workflows directly in the shell.</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section container">
+      <div class="contact-box">
+        <div>
+          <span class="section-eyebrow mono">// 04. GET IN TOUCH</span>
+          <h2 class="section-title" data-i18n="contact.title">Let's Connect</h2>
+          <p class="contact-desc" data-i18n="contact.desc">
+            Open to discussions around time-series storage, VictoriaMetrics / InfluxDB operations, virtualization, and Go infrastructure tooling.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a href="mailto:surenwuyuwuqiu@outlook.com" class="btn btn-primary mono">
+            surenwuyuwuqiu@outlook.com
+          </a>
+          <a href="https://github.com/surenwuyuwuqiu" target="_blank" rel="noopener noreferrer" class="btn btn-secondary mono">
+            github.com/surenwuyuwuqiu
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <div class="footer-inner mono">
+      <span>© <span id="year">2026</span> John (@surenwuyuwuqiu)</span>
+      <span class="muted" data-i18n="footer.note">Built with pure HTML, CSS &amp; Vanilla JS · Hosted on GitHub Pages</span>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast mono" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
