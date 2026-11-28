@@ -7,17 +7,28 @@ const i18n = {
     'hero.status': 'Building reliable storage & infrastructure tooling',
     'hero.title': 'Systems, Time-Series Storage & Infrastructure Engineering.',
     'hero.desc':
-      'I build practical Go tooling for observability & time-series databases (VictoriaMetrics, InfluxDB) and dig deep into Linux virtualization, UEFI/OVMF firmware, and eBPF.',
+      'Core Contributor to ys-ll/uniterm (115+ merged PRs). I build practical Go tooling for observability & time-series databases (VictoriaMetrics, InfluxDB) and dig deep into Linux virtualization, UEFI/OVMF firmware, and eBPF.',
     'hero.ctaProjects': 'Explore Projects',
     'hero.copyEmail': 'Copy Email',
+    'metrics.prs': 'Merged PRs (uniterm)',
+    'metrics.unitermStars': 'uniterm GitHub ★',
     'metrics.repos': 'Public Repos',
-    'metrics.stars': 'Total Stars',
     'metrics.langs': 'Primary Stack',
-    'metrics.since': 'On GitHub Since',
-    'projects.title': 'Original Projects & Engineering Notes',
+    'projects.title': 'Core Contributions & Original Projects',
     'filter.all': 'All',
+    'filter.oss': 'Core Open Source',
     'filter.tsdb': 'TSDB & Storage',
     'filter.virt': 'Virtualization & UEFI',
+    'proj.uniterm.role': 'Core Contributor · 115+ Merged PRs',
+    'proj.uniterm.desc':
+      'All-in-one cross-platform terminal covering 30+ protocols — SSH, RDP, SFTP, databases, Kubernetes and more — with a built-in AI Agent that runs multi-turn shell commands autonomously.',
+    'proj.uniterm.prsLink': 'View My 115+ Merged PRs ↗',
+    'proj.uniterm.h1':
+      'SSH & Bastion: per-host automatic TOTP auth, multi-hop jump hosts on macOS/Windows, and built-in SSH TCP forwarding',
+    'proj.uniterm.h2':
+      'MCP & AI Agent Runtime: background SSH sessions, authenticated SSH transport reuse for file transfers, and command slot concurrency recovery',
+    'proj.uniterm.h3':
+      'Cross-Platform & DB Clients: PostgreSQL schema-qualified CRUD, cross-device skill sync, and macOS/Windows terminal stability',
     'proj.vmbackup.desc':
       'Selectively mirror VictoriaMetrics vmstorage snapshots by calendar month (YYYY_MM). Zero fork of upstream code — imports official lib/backup transport directly with 100% vmrestore-compatible output.',
     'proj.vmbackup.h1':
@@ -71,17 +82,28 @@ const i18n = {
     'hero.status': '专注可靠存储与基础设施工程工具',
     'hero.title': '系统工程、时序存储与基础设施实践。',
     'hero.desc':
-      '专注使用 Go 构建可观测性与时序数据库（VictoriaMetrics、InfluxDB）运维工具，并持续深耕 Linux 虚拟化、UEFI/OVMF 固件与 eBPF 技术。',
+      'ys-ll/uniterm 核心贡献者（115+ 已合并 PR）。专注使用 Go 构建可观测性与时序数据库（VictoriaMetrics、InfluxDB）运维工具，并持续深耕 Linux 虚拟化、UEFI/OVMF 固件与 eBPF 技术。',
     'hero.ctaProjects': '查看项目',
     'hero.copyEmail': '复制邮箱',
+    'metrics.prs': 'uniterm 已合并 PR',
+    'metrics.unitermStars': 'uniterm GitHub ★',
     'metrics.repos': '公开仓库',
-    'metrics.stars': '累计 Star',
     'metrics.langs': '主力技术栈',
-    'metrics.since': '加入 GitHub',
-    'projects.title': '原创项目与工程笔记',
+    'projects.title': '核心开源贡献与原创项目',
     'filter.all': '全部',
+    'filter.oss': '核心开源贡献',
     'filter.tsdb': '时序数据库与存储',
     'filter.virt': '虚拟化与固件',
+    'proj.uniterm.role': '核心贡献者 · 115+ 已合并 PR',
+    'proj.uniterm.desc':
+      '一站式跨平台全协议终端，覆盖 SSH、RDP、SFTP、数据库、Kubernetes 等 30+ 协议，内置可自主执行多轮 Shell 命令的 AI Agent。',
+    'proj.uniterm.prsLink': '查看我贡献的 115+ PR ↗',
+    'proj.uniterm.h1':
+      'SSH 与堡垒机：按主机自动 TOTP 认证、macOS/Windows 多级跳板机支持、内置 SSH 服务 TCP 转发',
+    'proj.uniterm.h2':
+      'MCP 与 AI Agent 运行时：后台 SSH 会话管理、文件传输复用认证通道、命令槽位恢复与并发控制',
+    'proj.uniterm.h3':
+      '跨平台与数据库客户端：PostgreSQL Schema 限定 CRUD、跨设备技能同步及 macOS/Windows 终端稳定性优化',
     'proj.vmbackup.desc':
       '按自然月（YYYY_MM）选择性备份 VictoriaMetrics vmstorage 快照。零 Fork 上游代码，直接复用官方 lib/backup 传输层，备份结果 100% 兼容开源 vmrestore。',
     'proj.vmbackup.h1': '免商业许可实现按时间窗口冷归档、合规留存与集群子集迁移',
@@ -212,17 +234,16 @@ const i18n = {
   }
 
   // Non-blocking live GitHub stats refresh
-  fetch('https://api.github.com/users/surenwuyuwuqiu/repos?per_page=100')
-    .then((res) => (res.ok ? res.json() : null))
-    .then((repos) => {
-      if (!Array.isArray(repos)) return;
-      const publicCount = repos.length;
-      const totalStars = repos.reduce((sum, r) => sum + (r.stargazers_count || 0), 0);
-
+  Promise.allSettled([
+    fetch('https://api.github.com/users/surenwuyuwuqiu/repos?per_page=100').then((r) =>
+      r.ok ? r.json() : null
+    ),
+    fetch('https://api.github.com/repos/ys-ll/uniterm').then((r) => (r.ok ? r.json() : null)),
+  ]).then(([reposRes, unitermRes]) => {
+    if (reposRes.status === 'fulfilled' && Array.isArray(reposRes.value)) {
+      const repos = reposRes.value;
       const reposEl = document.getElementById('stat-repos');
-      const starsEl = document.getElementById('stat-stars');
-      if (reposEl) reposEl.textContent = String(publicCount);
-      if (starsEl) starsEl.textContent = String(totalStars);
+      if (reposEl) reposEl.textContent = String(repos.length);
 
       const starMap = new Map(repos.map((r) => [r.name, r.stargazers_count || 0]));
       projectCards.forEach((card) => {
@@ -232,8 +253,18 @@ const i18n = {
           if (starSpan) starSpan.textContent = String(starMap.get(repoName));
         }
       });
-    })
-    .catch(() => {
-      // Keep static fallback values silently
-    });
+    }
+
+    if (
+      unitermRes.status === 'fulfilled' &&
+      unitermRes.value &&
+      typeof unitermRes.value.stargazers_count === 'number'
+    ) {
+      const formatted = unitermRes.value.stargazers_count.toLocaleString();
+      const heroStars = document.getElementById('stat-uniterm-stars');
+      const cardStars = document.getElementById('uniterm-card-stars');
+      if (heroStars) heroStars.textContent = formatted;
+      if (cardStars) cardStars.textContent = formatted;
+    }
+  });
 })();

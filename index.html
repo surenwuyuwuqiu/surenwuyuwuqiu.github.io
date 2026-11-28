@@ -70,7 +70,7 @@
         </h1>
 
         <p class="hero-desc" data-i18n="hero.desc">
-          I build practical Go tooling for observability &amp; time-series databases (VictoriaMetrics, InfluxDB) and dig deep into Linux virtualization, UEFI/OVMF firmware, and eBPF.
+          Core Contributor to <a href="https://github.com/ys-ll/uniterm" target="_blank" rel="noopener noreferrer" class="inline-link">ys-ll/uniterm</a> (115+ merged PRs). I build practical Go tooling for observability &amp; time-series databases (VictoriaMetrics, InfluxDB) and dig deep into Linux virtualization, UEFI/OVMF firmware, and eBPF.
         </p>
 
         <div class="hero-actions">
@@ -89,20 +89,20 @@
 
         <div class="metrics-strip">
           <div class="metric">
-            <span class="metric-val mono" id="stat-repos">9</span>
-            <span class="metric-label" data-i18n="metrics.repos">Public Repos</span>
+            <span class="metric-val mono">115+</span>
+            <span class="metric-label" data-i18n="metrics.prs">Merged PRs (uniterm)</span>
           </div>
           <div class="metric">
-            <span class="metric-val mono" id="stat-stars">4</span>
-            <span class="metric-label" data-i18n="metrics.stars">Total Stars</span>
+            <span class="metric-val mono" id="stat-uniterm-stars">1,293</span>
+            <span class="metric-label" data-i18n="metrics.unitermStars">uniterm GitHub ★</span>
+          </div>
+          <div class="metric">
+            <span class="metric-val mono" id="stat-repos">10</span>
+            <span class="metric-label" data-i18n="metrics.repos">Public Repos</span>
           </div>
           <div class="metric">
             <span class="metric-val mono">Go / C</span>
             <span class="metric-label" data-i18n="metrics.langs">Primary Stack</span>
-          </div>
-          <div class="metric">
-            <span class="metric-val mono">2020</span>
-            <span class="metric-label" data-i18n="metrics.since">On GitHub Since</span>
           </div>
         </div>
       </div>
@@ -122,14 +122,18 @@
             <div class="t-line"><span class="t-prompt">$</span> <span class="t-cmd">cat</span> <span class="t-arg">profile.yaml</span></div>
             <pre class="t-output"><span class="t-key">handle</span>:   <span class="t-str">"surenwuyuwuqiu"</span>
 <span class="t-key">name</span>:     <span class="t-str">"John"</span>
+<span class="t-key">role</span>:     <span class="t-str">"Core Contributor @ ys-ll/uniterm"</span>
 <span class="t-key">focus</span>:
+  - <span class="t-val">Cross-Platform Terminal, SSH &amp; MCP/AI Agent</span>
   - <span class="t-val">Time-Series DBs (VictoriaMetrics, InfluxDB)</span>
-  - <span class="t-val">Backup, Recovery &amp; Storage Internals</span>
   - <span class="t-val">Virtualization (KVM, libvirt, QEMU, EDK2)</span>
-  - <span class="t-val">eBPF &amp; HPC Cluster Operations</span>
-<span class="t-key">ethos</span>:    <span class="t-str">"Zero-fork pragmatism, safe by default."</span></pre>
-            <div class="t-line"><span class="t-prompt">$</span> <span class="t-cmd">gh</span> <span class="t-arg">repo list --source --limit 4</span></div>
+  - <span class="t-val">eBPF &amp; HPC Cluster Operations</span></pre>
+            <div class="t-line"><span class="t-prompt">$</span> <span class="t-cmd">gh</span> <span class="t-arg">repo list --featured</span></div>
             <div class="t-list">
+              <a href="https://github.com/ys-ll/uniterm" target="_blank" rel="noopener noreferrer" class="t-row t-row-highlight">
+                <span class="t-repo">ys-ll/uniterm</span>
+                <span class="t-meta">Core Contributor · 115+ PRs</span>
+              </a>
               <a href="https://github.com/surenwuyuwuqiu/vmbackup-partition" target="_blank" rel="noopener noreferrer" class="t-row">
                 <span class="t-repo">vmbackup-partition</span>
                 <span class="t-meta">Go · VM snapshot partitioning</span>
@@ -141,10 +145,6 @@
               <a href="https://github.com/surenwuyuwuqiu/hygon-edk2" target="_blank" rel="noopener noreferrer" class="t-row">
                 <span class="t-repo">hygon-edk2</span>
                 <span class="t-meta">UEFI · OVMF custom build</span>
-              </a>
-              <a href="https://github.com/surenwuyuwuqiu/libvirtDomainXMLFormat-Chinese" target="_blank" rel="noopener noreferrer" class="t-row">
-                <span class="t-repo">libvirtDomainXMLFormat-Chinese</span>
-                <span class="t-meta">Docs · libvirt XML CN</span>
               </a>
             </div>
           </div>
@@ -161,12 +161,56 @@
         </div>
         <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
           <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true" data-i18n="filter.all">All</button>
+          <button class="filter-btn" data-filter="oss" role="tab" aria-selected="false" data-i18n="filter.oss">Core Open Source</button>
           <button class="filter-btn" data-filter="tsdb" role="tab" aria-selected="false" data-i18n="filter.tsdb">TSDB &amp; Storage</button>
           <button class="filter-btn" data-filter="virt" role="tab" aria-selected="false" data-i18n="filter.virt">Virtualization &amp; UEFI</button>
         </div>
       </div>
 
       <div class="projects-grid" id="projects-grid">
+        <!-- Spotlight: Core Contributor -->
+        <article class="card project-card spotlight-card" data-category="oss" data-repo="ys-ll/uniterm">
+          <div class="card-top">
+            <div class="pill-group">
+              <span class="pill pill-core mono" data-i18n="proj.uniterm.role">Core Contributor · 115+ Merged PRs</span>
+              <span class="pill pill-accent mono">Go · Wails · 30+ Protocols · AI Agent</span>
+            </div>
+            <span class="repo-stat mono" title="GitHub Stars">★ <span class="star-count" id="uniterm-card-stars">1,293</span></span>
+          </div>
+          <div class="spotlight-body">
+            <div class="spotlight-main">
+              <h3 class="card-title spotlight-title">
+                <a href="https://github.com/ys-ll/uniterm" target="_blank" rel="noopener noreferrer">
+                  ys-ll/uniterm
+                  <span class="arrow" aria-hidden="true">↗</span>
+                </a>
+              </h3>
+              <p class="card-desc" data-i18n="proj.uniterm.desc">
+                All-in-one cross-platform terminal covering 30+ protocols — SSH, RDP, SFTP, databases, Kubernetes and more — with a built-in AI Agent that runs multi-turn shell commands autonomously.
+              </p>
+              <div class="spotlight-links mono">
+                <a href="https://github.com/ys-ll/uniterm/pulls?q=is%3Apr+is%3Amerged+author%3Asurenwuyuwuqiu" target="_blank" rel="noopener noreferrer" class="spotlight-link" data-i18n="proj.uniterm.prsLink">View My 115+ Merged PRs ↗</a>
+                <a href="https://uniterm.net" target="_blank" rel="noopener noreferrer" class="spotlight-link">uniterm.net ↗</a>
+              </div>
+            </div>
+            <ul class="card-highlights spotlight-highlights">
+              <li data-i18n="proj.uniterm.h1">SSH &amp; Bastion: per-host automatic TOTP auth, multi-hop jump hosts on macOS/Windows, and built-in SSH TCP forwarding</li>
+              <li data-i18n="proj.uniterm.h2">MCP &amp; AI Agent Runtime: background SSH sessions, authenticated SSH transport reuse for file transfers, and command slot concurrency recovery</li>
+              <li data-i18n="proj.uniterm.h3">Cross-Platform &amp; DB Clients: PostgreSQL schema-qualified CRUD, cross-device skill sync, and macOS/Windows terminal stability</li>
+            </ul>
+          </div>
+          <div class="card-footer">
+            <div class="tag-list mono">
+              <span>Go</span>
+              <span>SSH / Bastion</span>
+              <span>MCP</span>
+              <span>AI Agent</span>
+              <span>Kubernetes</span>
+              <span>PostgreSQL</span>
+            </div>
+            <span class="updated mono">2026-11</span>
+          </div>
+        </article>
         <!-- Project 1 -->
         <article class="card project-card" data-category="tsdb" data-repo="vmbackup-partition">
           <div class="card-top">
@@ -344,7 +388,7 @@
         </div>
       </div>
 
-      <div class="eco-grid">
+      <div class="eco-grid eco-grid-3">
         <a href="https://github.com/surenwuyuwuqiu/VictoriaMetrics" target="_blank" rel="noopener noreferrer" class="eco-item">
           <div class="eco-head">
             <span class="eco-name mono">VictoriaMetrics</span>
@@ -367,14 +411,6 @@
             <span class="eco-lang mono">Go</span>
           </div>
           <p data-i18n="eco.clusctl">Batch operations &amp; maintenance utility for high-performance computing (HPC) cluster compute nodes.</p>
-        </a>
-
-        <a href="https://github.com/surenwuyuwuqiu/uniterm" target="_blank" rel="noopener noreferrer" class="eco-item">
-          <div class="eco-head">
-            <span class="eco-name mono">uniterm</span>
-            <span class="eco-lang mono">Go</span>
-          </div>
-          <p data-i18n="eco.uniterm">Modern cross-platform terminal emulator exploring autonomous AI agent workflows directly in the shell.</p>
         </a>
       </div>
     </section>

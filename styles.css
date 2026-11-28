@@ -244,6 +244,18 @@ a {
   max-width: 54ch;
 }
 
+.inline-link {
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 0.94em;
+  border-bottom: 1px dashed color-mix(in srgb, var(--accent) 55%, transparent);
+  transition: border-color 0.16s ease;
+}
+
+.inline-link:hover {
+  border-bottom-color: var(--accent);
+}
+
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
@@ -438,6 +450,11 @@ a {
   border-color: rgba(52, 211, 153, 0.28);
 }
 
+.t-row-highlight {
+  background: rgba(52, 211, 153, 0.08);
+  border-color: rgba(52, 211, 153, 0.26);
+}
+
 .t-repo {
   color: #34d399;
   font-weight: 500;
@@ -560,6 +577,68 @@ a {
   background: var(--accent-soft);
   border-color: transparent;
   color: var(--accent);
+}
+
+.pill-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pill-core {
+  background: rgba(56, 189, 248, 0.14);
+  border-color: rgba(56, 189, 248, 0.35);
+  color: var(--accent-2);
+  font-weight: 600;
+}
+
+.spotlight-card {
+  grid-column: 1 / -1;
+  border-color: color-mix(in srgb, var(--accent) 32%, var(--border));
+  background: linear-gradient(135deg, var(--bg-card) 0%, color-mix(in srgb, var(--accent-soft) 45%, var(--bg-card)) 100%);
+}
+
+.spotlight-card:hover {
+  border-color: color-mix(in srgb, var(--accent) 55%, var(--border-strong));
+}
+
+.spotlight-body {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 24px;
+  align-items: start;
+  margin-bottom: 14px;
+}
+
+.spotlight-title {
+  font-size: 1.32rem;
+}
+
+.spotlight-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 12px;
+  font-size: 0.8rem;
+}
+
+.spotlight-link {
+  color: var(--accent);
+  transition: opacity 0.16s ease;
+}
+
+.spotlight-link:hover {
+  opacity: 0.8;
+  text-decoration: underline;
+}
+
+.spotlight-highlights {
+  margin-bottom: 0;
+  padding-top: 4px;
+}
+
+.eco-grid-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .repo-stat {
@@ -801,7 +880,9 @@ a {
     padding-top: 40px;
   }
 
-  .stack-grid {
+  .stack-grid,
+  .spotlight-body,
+  .eco-grid-3 {
     grid-template-columns: 1fr;
   }
 }
