@@ -5,7 +5,7 @@ const i18n = {
     'nav.explorations': 'Ecosystem',
     'nav.contact': 'Contact',
     'hero.status': 'Engineer · Practitioner in Linux, HPC & Observability',
-    'hero.title': 'Systems, Time-Series Storage & Infrastructure Engineering.',
+    'hero.title': 'Systems, Observability & Infrastructure Engineering.',
     'hero.desc':
       'Engineer and practitioner in Linux, HPC, and Observability. Core Contributor to ys-ll/uniterm (115+ merged PRs). I build practical Go tooling for time-series databases (VictoriaMetrics, InfluxDB) and dig deep into Linux virtualization, UEFI/OVMF firmware, and eBPF.',
     'hero.ctaProjects': 'Explore Projects',
@@ -17,7 +17,7 @@ const i18n = {
     'projects.title': 'Core Contributions & Original Projects',
     'filter.all': 'All',
     'filter.oss': 'Core Open Source',
-    'filter.tsdb': 'TSDB & Storage',
+    'filter.tsdb': 'Observability',
     'filter.virt': 'Virtualization & UEFI',
     'proj.uniterm.role': 'Core Contributor · 115+ Merged PRs',
     'proj.uniterm.desc':
@@ -50,7 +50,7 @@ const i18n = {
     'proj.libvirt.h1': 'Quick parameter lookup for KVM/QEMU domain XML definitions',
     'proj.libvirt.h2': 'Offline-friendly Markdown reference aligned with upstream libvirt docs',
     'stack.title': 'Core Focus & Engineering Stack',
-    'stack.tsdb.title': 'Time-Series & Observability',
+    'stack.tsdb.title': 'Observability',
     'stack.tsdb.desc':
       'Storage layout analysis, snapshot backup/restore pipelines, metadata recovery, and production reliability for high-volume metrics.',
     'stack.systems.title': 'Systems & Languages',
@@ -76,7 +76,7 @@ const i18n = {
     'nav.explorations': '社区生态',
     'nav.contact': '联系我',
     'hero.status': '工程师 · Linux、HPC、可观测领域实践者',
-    'hero.title': '系统工程、时序存储与基础设施实践。',
+    'hero.title': '系统工程、可观测与基础设施实践。',
     'hero.desc':
       '工程师，Linux、HPC、可观测领域的实践者，ys-ll/uniterm 核心贡献者（115+ 已合并 PR）。专注使用 Go 构建时序数据库（VictoriaMetrics、InfluxDB）与基础设施工程工具，并持续深耕 Linux 虚拟化、UEFI/OVMF 固件与 eBPF 技术。',
     'hero.ctaProjects': '查看项目',
@@ -88,7 +88,7 @@ const i18n = {
     'projects.title': '核心开源贡献与原创项目',
     'filter.all': '全部',
     'filter.oss': '核心开源贡献',
-    'filter.tsdb': '时序数据库与存储',
+    'filter.tsdb': '可观测',
     'filter.virt': '虚拟化与固件',
     'proj.uniterm.role': '核心贡献者 · 115+ 已合并 PR',
     'proj.uniterm.desc':
@@ -117,7 +117,7 @@ const i18n = {
     'proj.libvirt.h1': '便于 KVM/QEMU 虚拟机 Domain XML 参数对照与排查',
     'proj.libvirt.h2': '纯 Markdown 格式，支持本地离线查阅并与官方文档结构对齐',
     'stack.title': '核心方向与技术栈',
-    'stack.tsdb.title': '时序数据库与可观测性',
+    'stack.tsdb.title': '可观测性',
     'stack.tsdb.desc':
       '深入存储目录结构、快照备份与恢复链路、元数据故障重建，保障大规模监控指标数据的稳定性与可运维性。',
     'stack.systems.title': '系统开发与编程语言',
