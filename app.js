@@ -64,10 +64,6 @@ const i18n = {
       'Fast, cost-effective monitoring solution and time-series database — upstream source studied for vmstorage partitioning & backup transport.',
     'eco.ebpf':
       'Step-by-step eBPF developer tutorial for kernel-level tracing, networking, and host observability.',
-    'eco.clusctl':
-      'Batch operations & maintenance utility for high-performance computing (HPC) cluster compute nodes.',
-    'eco.uniterm':
-      'Modern cross-platform terminal emulator exploring autonomous AI agent workflows directly in the shell.',
     'contact.title': "Let's Connect",
     'contact.desc':
       'Open to discussions around time-series storage, VictoriaMetrics / InfluxDB operations, virtualization, and Go infrastructure tooling.',
@@ -135,10 +131,6 @@ const i18n = {
       '高性能、低成本的监控与时序数据库 — 深入研读其 vmstorage 分区与备份传输源码。',
     'eco.ebpf':
       '循序渐进的 eBPF 开发者教程，用于内核级追踪、网络与主机可观测性实践。',
-    'eco.clusctl':
-      '高性能计算（HPC）集群计算节点批处理与运维管理工具。',
-    'eco.uniterm':
-      '内置自主 AI Agent 的现代跨平台终端模拟器，探索终端原生智能运维工作流。',
     'contact.title': '保持联系',
     'contact.desc':
       '欢迎交流时序存储、VictoriaMetrics / InfluxDB 生产运维、虚拟化底层技术以及 Go 基础设施工程实践。',
