@@ -43,6 +43,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 65px;
 }
 
 body {
@@ -343,6 +344,16 @@ a {
   color: var(--text-muted);
 }
 
+.github-stat {
+  align-self: flex-start;
+  white-space: nowrap;
+}
+
+.github-stat:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
 /* Terminal Card */
 .terminal {
   background: #0d131b;
@@ -498,6 +509,8 @@ a {
 /* Filters */
 .filter-bar {
   display: inline-flex;
+  flex-wrap: wrap;
+  max-width: 100%;
   gap: 6px;
   background: var(--bg-elev);
   padding: 4px;
@@ -521,7 +534,7 @@ a {
   color: var(--text);
 }
 
-.filter-btn.active {
+.filter-btn[aria-pressed="true"] {
   background: var(--accent-soft);
   color: var(--accent);
 }
@@ -558,6 +571,7 @@ a {
 
 .card-top {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
@@ -614,7 +628,7 @@ a {
   font-size: 1.32rem;
 }
 
-.spotlight-links {
+.card-links {
   display: flex;
   flex-wrap: wrap;
   gap: 14px;
@@ -622,12 +636,16 @@ a {
   font-size: 0.8rem;
 }
 
-.spotlight-link {
+.project-card > .card-links {
+  margin: 0 0 14px;
+}
+
+.card-link {
   color: var(--accent);
   transition: opacity 0.16s ease;
 }
 
-.spotlight-link:hover {
+.card-link:hover {
   opacity: 0.8;
   text-decoration: underline;
 }
@@ -635,6 +653,10 @@ a {
 .spotlight-highlights {
   margin-bottom: 0;
   padding-top: 4px;
+}
+
+.spotlight-highlights .card-link {
+  white-space: nowrap;
 }
 
 .eco-grid-3 {
@@ -888,8 +910,29 @@ a {
 }
 
 @media (max-width: 720px) {
+  html {
+    scroll-padding-top: 112px;
+  }
+
+  .header-inner {
+    height: auto;
+    min-height: 64px;
+    flex-wrap: wrap;
+    row-gap: 4px;
+    padding-top: 10px;
+  }
+
   .nav-links {
-    display: none;
+    order: 1;
+    width: 100%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0 8px;
+    font-size: 0.8rem;
+  }
+
+  .nav-links a {
+    padding: 9px 0;
   }
 
   .projects-grid,

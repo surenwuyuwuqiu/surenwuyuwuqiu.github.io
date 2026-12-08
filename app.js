@@ -6,15 +6,17 @@ const i18n = {
     'nav.contact': 'Contact',
     'hero.status': 'Engineer · Practitioner in Linux, HPC & Observability',
     'hero.title': 'Systems, Observability & Infrastructure Engineering.',
-    'hero.desc':
-      'Engineer and practitioner in Linux, HPC, and Observability. Core Contributor to ys-ll/uniterm (115+ merged PRs). I build practical Go tooling for time-series databases (VictoriaMetrics, InfluxDB) and dig deep into Linux virtualization, UEFI/OVMF firmware, and eBPF.',
+    'hero.descIntro': 'Engineer and practitioner in Linux, HPC, and Observability. Core Contributor to',
+    'hero.descDetails':
+      '(115+ merged PRs). I build practical Go tooling for time-series databases (VictoriaMetrics, InfluxDB) and dig deep into Linux virtualization, UEFI/OVMF firmware, and eBPF.',
     'hero.ctaProjects': 'Explore Projects',
     'hero.copyEmail': 'Copy Email',
     'metrics.prs': 'Merged PRs (uniterm)',
-    'metrics.unitermStars': 'uniterm GitHub ★',
+    'metrics.unitermStars': 'UniTerm Stars',
     'metrics.repos': 'Public Repos',
     'metrics.langs': 'Primary Stack',
     'projects.title': 'Core Contributions & Original Projects',
+    'filter.label': 'Filter projects by category',
     'filter.all': 'All',
     'filter.oss': 'Core Open Source',
     'filter.tsdb': 'Observability',
@@ -22,7 +24,7 @@ const i18n = {
     'proj.uniterm.role': 'Core Contributor · 115+ Merged PRs',
     'proj.uniterm.desc':
       'All-in-one cross-platform terminal covering 30+ protocols — SSH, RDP, SFTP, databases, Kubernetes and more — with a built-in AI Agent that runs multi-turn shell commands autonomously.',
-    'proj.uniterm.prsLink': 'View My 115+ Merged PRs ↗',
+    'proj.uniterm.prsLink': 'My merged PRs ↗',
     'proj.uniterm.h1':
       'SSH & Bastion: per-host automatic TOTP auth, multi-hop jump hosts on macOS/Windows, and built-in SSH TCP forwarding',
     'proj.uniterm.h2':
@@ -35,12 +37,15 @@ const i18n = {
       'Time-windowed archiving & cluster subset migration without commercial licensing',
     'proj.vmbackup.h2':
       'Built-in dryRun planning, empty-backup & expected-month safety guards',
+    'proj.vmbackup.quickstart': 'Quick start ↗',
     'proj.metamaker.desc':
-      'InfluxDB meta.db reconstruction tool (metamaker) for recovering corrupted or lost metadata from surviving shard directories, paired with bilingual production recovery playbooks.',
+      'Reconstruct or repair InfluxDB 1.x metadata (meta.db) from surviving shard directories. Includes English and Chinese recovery guides.',
     'proj.metamaker.h1':
       'Rebuilds InfluxDB metadata cleanly when meta.db is unavailable',
     'proj.metamaker.h2':
       'Includes step-by-step EN/CN operations manual & verification checklists',
+    'proj.metamaker.guideEn': 'Recovery guide (EN) ↗',
+    'proj.metamaker.guideZh': 'Recovery guide (中文) ↗',
     'proj.edk2.desc':
       'Hands-on engineering documentation for building custom Hygon EDK2 / OVMF firmware images (OVMF_CODE.fd, OVMF_VARS.fd), boot logo customization, QEMU/virt-manager validation, and UCS-2 bitmap font internals.',
     'proj.edk2.h1': 'End-to-end GCC5 toolchain setup & OvmfPkg build workflow',
@@ -77,15 +82,17 @@ const i18n = {
     'nav.contact': '联系我',
     'hero.status': '工程师 · Linux、HPC、可观测领域实践者',
     'hero.title': '系统工程、可观测与基础设施实践。',
-    'hero.desc':
-      '工程师，Linux、HPC、可观测领域的实践者，ys-ll/uniterm 核心贡献者（115+ 已合并 PR）。专注使用 Go 构建时序数据库（VictoriaMetrics、InfluxDB）与基础设施工程工具，并持续深耕 Linux 虚拟化、UEFI/OVMF 固件与 eBPF 技术。',
+    'hero.descIntro': '从事 Linux、HPC 和可观测性相关工程工作，也是',
+    'hero.descDetails':
+      '的核心贡献者（115 个以上已合并的 PR）。使用 Go 开发 VictoriaMetrics、InfluxDB 和基础设施工具，并持续研究 Linux 虚拟化、UEFI/OVMF 固件和 eBPF。',
     'hero.ctaProjects': '查看项目',
     'hero.copyEmail': '复制邮箱',
     'metrics.prs': 'uniterm 已合并 PR',
-    'metrics.unitermStars': 'uniterm GitHub ★',
+    'metrics.unitermStars': 'UniTerm Star 数',
     'metrics.repos': '公开仓库',
     'metrics.langs': '主力技术栈',
     'projects.title': '核心开源贡献与原创项目',
+    'filter.label': '按类别筛选项目',
     'filter.all': '全部',
     'filter.oss': '核心开源贡献',
     'filter.tsdb': '可观测',
@@ -93,7 +100,7 @@ const i18n = {
     'proj.uniterm.role': '核心贡献者 · 115+ 已合并 PR',
     'proj.uniterm.desc':
       '一站式跨平台全协议终端，覆盖 SSH、RDP、SFTP、数据库、Kubernetes 等 30+ 协议，内置可自主执行多轮 Shell 命令的 AI Agent。',
-    'proj.uniterm.prsLink': '查看我贡献的 115+ PR ↗',
+    'proj.uniterm.prsLink': '查看我已合并的 PR ↗',
     'proj.uniterm.h1':
       'SSH 与堡垒机：按主机自动 TOTP 认证、macOS/Windows 多级跳板机支持、内置 SSH 服务 TCP 转发',
     'proj.uniterm.h2':
@@ -104,10 +111,13 @@ const i18n = {
       '按自然月（YYYY_MM）选择性备份 VictoriaMetrics vmstorage 快照。零 Fork 上游代码，直接复用官方 lib/backup 传输层，备份结果 100% 兼容开源 vmrestore。',
     'proj.vmbackup.h1': '免商业许可实现按时间窗口冷归档、合规留存与集群子集迁移',
     'proj.vmbackup.h2': '内置 dryRun 计划预览、空备份保护与预期月份校验机制',
+    'proj.vmbackup.quickstart': '快速开始 ↗',
     'proj.metamaker.desc':
-      'InfluxDB meta.db 元数据重建工具（metamaker），用于在元数据损坏或丢失时基于现存分片恢复元数据，并配套完整的中英文生产故障恢复手册。',
+      '从现存分片重建或修复 InfluxDB 1.x 的元数据（meta.db），并提供中英文恢复手册。',
     'proj.metamaker.h1': '在 meta.db 不可用场景下可靠重建 InfluxDB 元数据',
     'proj.metamaker.h2': '提供分步中英文运维恢复手册（OPERATIONS_CN/EN）与核查清单',
+    'proj.metamaker.guideEn': '恢复手册（英文）↗',
+    'proj.metamaker.guideZh': '恢复手册（中文）↗',
     'proj.edk2.desc':
       '海光平台 EDK2 / OVMF UEFI 固件（OVMF_CODE.fd、OVMF_VARS.fd）定制编译实践笔记，涵盖自定义启动 Logo、QEMU/virt-manager 验证以及 UCS-2 点阵字库原理分析。',
     'proj.edk2.h1': '完整的 GCC5 工具链配置与 OvmfPkg 固件构建流程',
@@ -146,7 +156,10 @@ const i18n = {
   const copyBtn = document.getElementById('copy-email-btn');
   const toast = document.getElementById('toast');
   const filterBtns = document.querySelectorAll('.filter-btn');
+  const filterBar = document.querySelector('.filter-bar');
   const projectCards = document.querySelectorAll('.project-card');
+  const quickstart = document.querySelector('[data-href-zh]');
+  const quickstartEn = quickstart.getAttribute('href');
 
   // Set current year
   const yearEl = document.getElementById('year');
@@ -177,6 +190,8 @@ const i18n = {
         el.textContent = dict[key];
       }
     });
+    filterBar.setAttribute('aria-label', dict[filterBar.dataset.i18nLabel]);
+    quickstart.setAttribute('href', lang === 'zh' ? quickstart.dataset.hrefZh : quickstartEn);
     const label = langToggle.querySelector('.lang-label');
     if (label) label.textContent = lang === 'en' ? '中文' : 'EN';
     localStorage.setItem('site-lang', lang);
@@ -193,9 +208,7 @@ const i18n = {
     btn.addEventListener('click', () => {
       const filter = btn.dataset.filter;
       filterBtns.forEach((b) => {
-        const active = b === btn;
-        b.classList.toggle('active', active);
-        b.setAttribute('aria-selected', String(active));
+        b.setAttribute('aria-pressed', String(b === btn));
       });
       projectCards.forEach((card) => {
         const match = filter === 'all' || card.dataset.category === filter;
@@ -225,38 +238,36 @@ const i18n = {
     });
   }
 
-  // Non-blocking live GitHub stats refresh
-  Promise.allSettled([
-    fetch('https://api.github.com/users/surenwuyuwuqiu/repos?per_page=100').then((r) =>
-      r.ok ? r.json() : null
-    ),
-    fetch('https://api.github.com/repos/ys-ll/uniterm').then((r) => (r.ok ? r.json() : null)),
-  ]).then(([reposRes, unitermRes]) => {
-    if (reposRes.status === 'fulfilled' && Array.isArray(reposRes.value)) {
-      const repos = reposRes.value;
-      const reposEl = document.getElementById('stat-repos');
-      if (reposEl) reposEl.textContent = String(repos.length);
+  // Each stat links to GitHub even if its live count is unavailable.
+  function fetchGitHub(path) {
+    return fetch(`https://api.github.com/${path}`)
+      .then((response) => (response.ok ? response.json() : null))
+      .catch(() => null);
+  }
 
-      const starMap = new Map(repos.map((r) => [r.name, r.stargazers_count || 0]));
-      projectCards.forEach((card) => {
-        const repoName = card.dataset.repo;
-        if (starMap.has(repoName)) {
-          const starSpan = card.querySelector('.star-count');
-          if (starSpan) starSpan.textContent = String(starMap.get(repoName));
-        }
-      });
+  function showStars(card, count) {
+    if (Number.isInteger(count)) {
+      card.querySelector('.repo-stat').textContent = `★ ${count.toLocaleString()}`;
+    }
+  }
+
+  const repoPageSize = 100;
+  fetchGitHub(`users/surenwuyuwuqiu/repos?per_page=${repoPageSize}`).then((repos) => {
+    if (!Array.isArray(repos)) return;
+
+    if (repos.length < repoPageSize) {
+      document.getElementById('stat-repos').textContent = String(repos.length);
     }
 
-    if (
-      unitermRes.status === 'fulfilled' &&
-      unitermRes.value &&
-      typeof unitermRes.value.stargazers_count === 'number'
-    ) {
-      const formatted = unitermRes.value.stargazers_count.toLocaleString();
-      const heroStars = document.getElementById('stat-uniterm-stars');
-      const cardStars = document.getElementById('uniterm-card-stars');
-      if (heroStars) heroStars.textContent = formatted;
-      if (cardStars) cardStars.textContent = formatted;
-    }
+    const starsByRepo = new Map(repos.map((repo) => [repo.name, repo.stargazers_count]));
+    projectCards.forEach((card) => showStars(card, starsByRepo.get(card.dataset.repo)));
+  });
+
+  fetchGitHub('repos/ys-ll/uniterm').then((repo) => {
+    const count = repo?.stargazers_count;
+    if (!Number.isInteger(count)) return;
+
+    document.getElementById('stat-uniterm-stars').textContent = count.toLocaleString();
+    showStars(document.querySelector('.spotlight-card'), count);
   });
 })();
